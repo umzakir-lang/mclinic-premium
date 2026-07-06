@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mclinic-premium",
+      "runtimeExecutable": "C:\\Users\\1\\Desktop\\mclinic-premium\\start-dev.cmd",
+      "runtimeArgs": [],
+      "port": 3015,
+      "autoPort": false
+    }
+  ]
+}

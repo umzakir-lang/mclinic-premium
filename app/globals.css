@@ -1,0 +1,294 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-onest, "Onest", system-ui, sans-serif);
+  --font-display: var(--font-onest, "Onest", system-ui, sans-serif);
+  --font-secondary: var(--font-dm-sans, "DM Sans", system-ui, sans-serif);
+  --color-deep: #0a1e35;
+  --color-navy: #0f2c54;
+  --color-surface: #14335e;
+  --color-card: #1a3d6e;
+  --color-blue: #76b9ff;
+  --color-blue-dim: #0f2c54;
+  --color-sky: #b0daff;
+  --color-accent: #76b9ff;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-border-blue: rgba(118, 185, 255, 0.3);
+  --color-text: #EEF2FF;
+  --color-muted: #94A3B8;
+  --color-light-bg: #EAF4FF;
+  --color-light-card: #FFFFFF;
+}
+
+/* ── Keyframes ───────────────────────────────── */
+@keyframes blob {
+  0%,100% { transform: translate(0,0) scale(1); }
+  33%      { transform: translate(40px,-60px) scale(1.12); }
+  66%      { transform: translate(-30px,30px) scale(0.9); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0px); }
+  50%      { transform: translateY(-14px); }
+}
+
+@keyframes fadeInUp {
+  from { opacity:0; transform:translateY(28px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity:0; }
+  to   { opacity:1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(24px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)    scale(1); }
+}
+
+@keyframes gradient-x {
+  0%,100% { background-position: 0% 50%; }
+  50%      { background-position: 100% 50%; }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% center; }
+  to   { background-position:  200% center; }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes scale-in {
+  from { opacity:0; transform:scale(0.92); }
+  to   { opacity:1; transform:scale(1); }
+}
+
+@keyframes pulse-ring {
+  0%   { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(2.0); opacity: 0; }
+}
+
+/* ── Global reset & base ─────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-secondary {
+  font-family: var(--font-secondary);
+}
+
+/* ── Custom scrollbar ────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #EAF4FF; }
+::-webkit-scrollbar-thumb { background: rgba(118,185,255,0.4); border-radius:4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(118,185,255,0.7); }
+
+/* ── Text selection ──────────────────────────── */
+::selection { background: rgba(118,185,255,0.35); color:#0f2c54; }
+
+/* ── Gradient text ──────────────────────────── */
+.grad-text {
+  background: linear-gradient(135deg, #76b9ff 0%, #3d8fe0 50%, #0f2c54 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-x 6s ease infinite;
+}
+
+.grad-text-blue {
+  background: linear-gradient(135deg, #1a5fa8 0%, #76b9ff 60%, #b0daff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.grad-text-warm {
+  background: linear-gradient(135deg, #b0daff, #76b9ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ── Dot grid pattern ────────────────────────── */
+.dot-grid {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dot-grid-dark {
+  background-image: radial-gradient(circle, rgba(15,44,84,0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* ── Glass morphism ──────────────────────────── */
+.glass {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.glass-light {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(176,218,255,0.5);
+}
+
+.glass-blue {
+  background: rgba(118,185,255,0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(118,185,255,0.25);
+}
+
+/* ── Animations ──────────────────────────────── */
+.animate-blob { animation: blob 12s ease-in-out infinite; }
+.animate-blob-delay-2 { animation: blob 10s ease-in-out infinite 3s; }
+.animate-blob-delay-4 { animation: blob 14s ease-in-out infinite 6s; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-float-slow { animation: float 8s ease-in-out infinite 2s; }
+.animate-fade-up { animation: fadeInUp 0.7s ease-out forwards; }
+.animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+.animate-gradient { animation: gradient-x 5s ease infinite; }
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.1) 50%, transparent 100%);
+  background-size: 200% auto;
+  animation: shimmer 2s linear infinite;
+}
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+.animate-scale-in { animation: scale-in 0.5s ease-out forwards; }
+.animate-pulse-ring { animation: pulse-ring 1.8s cubic-bezier(0.2,0.5,0.4,1) infinite; }
+
+/* ── Reveal on scroll ────────────────────────── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s cubic-bezier(0.22,1,0.36,1), transform 0.65s cubic-bezier(0.22,1,0.36,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.08s; }
+.reveal-delay-2 { transition-delay: 0.16s; }
+.reveal-delay-3 { transition-delay: 0.24s; }
+.reveal-delay-4 { transition-delay: 0.32s; }
+.reveal-delay-5 { transition-delay: 0.40s; }
+
+/* ── Glow effects ────────────────────────────── */
+.glow-blue {
+  box-shadow: 0 0 40px rgba(118,185,255,0.4), 0 0 80px rgba(118,185,255,0.15);
+}
+.glow-soft {
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+.shadow-card {
+  box-shadow: 0 2px 12px rgba(15,44,84,0.06), 0 1px 3px rgba(15,44,84,0.04);
+}
+.shadow-card-hover {
+  box-shadow: 0 12px 40px rgba(15,44,84,0.12), 0 4px 12px rgba(118,185,255,0.15);
+}
+
+/* ── Eyebrow labels ─────────────────────────── */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b0daff;
+}
+.eyebrow::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #76b9ff;
+  box-shadow: 0 0 8px rgba(118,185,255,0.6);
+  flex-shrink: 0;
+}
+
+.eyebrow-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #0f2c54;
+}
+.eyebrow-dark::before {
+  content: '';
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #76b9ff;
+  box-shadow: 0 0 6px rgba(118,185,255,0.5);
+  flex-shrink: 0;
+}
+
+/* ── Section divider ────────────────────────── */
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b0daff, transparent);
+}
+
+/* ── Input styles ────────────────────────────── */
+.input-dark {
+  background: rgba(255,255,255,0.06);
+  border: 1.5px solid rgba(255,255,255,0.12);
+  color: #EEF2FF;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  width: 100%;
+}
+.input-dark::placeholder { color: rgba(255,255,255,0.25); }
+.input-dark:focus {
+  border-color: rgba(118,185,255,0.7);
+  box-shadow: 0 0 0 3px rgba(118,185,255,0.12);
+  background: rgba(255,255,255,0.09);
+}
+
+.input-light {
+  background: #f7fbff;
+  border: 1.5px solid #d0e8ff;
+  color: #0F172A;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+  width: 100%;
+}
+.input-light::placeholder { color: #94A3B8; }
+.input-light:focus {
+  border-color: #76b9ff;
+  box-shadow: 0 0 0 3px rgba(118,185,255,0.15);
+  background: white;
+}

@@ -1,0 +1,706 @@
+{
+  "nav": {
+    "approach": "Approach",
+    "checkups": "Check-ups",
+    "services": "Services",
+    "about": "About",
+    "doctors": "Doctors",
+    "blog": "Blog",
+    "reviews": "Reviews",
+    "prices": "Prices",
+    "contacts": "Contacts",
+    "book": "Book Now"
+  },
+  "doctors": {
+    "eyebrow": "Our Team",
+    "title": "Our Doctors",
+    "subtitle": "Specialists with years of experience in integrative and evidence-based medicine",
+    "cta": "Book Appointment",
+    "experienceLabel": "years experience",
+    "filterAll": "All",
+    "categories": {
+      "lor": "ENT",
+      "uzi": "Ultrasound",
+      "pediatrics": "Pediatrics",
+      "cardiology": "Cardiology",
+      "therapy": "Therapy",
+      "other": "Other"
+    },
+    "items": [
+      {
+        "name": "Umarova Mukadas Mukhtarovna",
+        "position": "ENT Specialist, Integrative Physician",
+        "specialty": "ENT consultations. Integrative appointments and check-up programs. Anti-age medicine.",
+        "experience": "20",
+        "education": "KazNMU (degree + MBA). University of Natural Medicine, California. PrevantAge, AntiAge Expert School.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT", "Integrative Medicine", "Anti-age", "Check-ups"]
+      },
+      {
+        "name": "Begalieva Gulmira Muratbekovna",
+        "position": "Cardiologist, Integrative Physician",
+        "specialty": "Pediatric and adult cardiology. ECG, cardiac ultrasound. Preventive cardiology.",
+        "experience": "16",
+        "education": "MUA (pediatrics). European Society of Cardiology member. PrevantAge, Anti-Age Expert. MBA.",
+        "category": "cardiology",
+        "photo": "",
+        "tags": ["Cardiology", "ECG", "Cardiac Ultrasound", "Preventive Medicine"]
+      },
+      {
+        "name": "Iliyas Gulzira Ayazbekovna",
+        "position": "Pediatrician, Integrative Physician",
+        "specialty": "Check-up programs only. Nutrigenetics, allergy diagnostics. Anti-age medicine.",
+        "experience": "21",
+        "education": "Kazakh State Medical Academy. Sorbonne University (Paris). Anti-Age Expert School. Nutrigenetics — 2020.",
+        "category": "pediatrics",
+        "photo": "",
+        "tags": ["Pediatrics", "Check-ups", "Nutrigenetics", "Anti-age"]
+      },
+      {
+        "name": "Zhumabayeva Gulmira Sotsialovna",
+        "position": "Cardiologist, Integrative Physician",
+        "specialty": "Cardiology for adults (18+). ECG and cardiac ultrasound for children from 5 years.",
+        "experience": "30",
+        "education": "Astana Medical University.",
+        "category": "cardiology",
+        "photo": "",
+        "tags": ["Cardiology", "ECG", "Echo CG"]
+      },
+      {
+        "name": "Kadirbay Sarbinaz Daribayevna",
+        "position": "ENT Specialist, Integrative Physician",
+        "specialty": "Full range of ENT services. Integrative appointments and check-up programs.",
+        "experience": "17",
+        "education": "Astana Medical University. Integrative medicine, PrevantAge, Moscow.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT", "Integrative Medicine", "Check-ups"]
+      },
+      {
+        "name": "Zhaparova Aizhan Kozhanovana",
+        "position": "Pediatrician, Integrative Physician",
+        "specialty": "Integrative pediatrics. Patients aged 0–18 years.",
+        "experience": "16",
+        "education": "KazNMU named after S.D. Asfendiyarov.",
+        "category": "pediatrics",
+        "photo": "",
+        "tags": ["Pediatrics", "Integrative Medicine"]
+      },
+      {
+        "name": "Zhampeyisova Anna Mikhailovna",
+        "position": "Ultrasound Specialist",
+        "specialty": "All types of pregnancy and gynecological ultrasound. Screenings.",
+        "experience": "22",
+        "education": "Karaganda SMA. Internship in Obstetrics & Gynecology. ISUOG and KazAUSD member.",
+        "category": "uzi",
+        "photo": "",
+        "tags": ["Ultrasound", "Screenings", "Obstetrics", "Gynecology"]
+      },
+      {
+        "name": "Ryskulbekova Madina Akpanovna",
+        "position": "Cardiologist, Rheumatologist",
+        "specialty": "Cardiology and rheumatology for children. Consultations (no Echo CG).",
+        "experience": "22",
+        "education": "Astana Medical University.",
+        "category": "cardiology",
+        "photo": "",
+        "tags": ["Cardiology", "Rheumatology", "Children"]
+      },
+      {
+        "name": "Orazalinova Saniya Utemisovna",
+        "position": "ENT Specialist",
+        "specialty": "Full range of ENT services for adults and children.",
+        "experience": "15",
+        "education": "Karaganda State Medical University. Astana MU — internship.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT"]
+      },
+      {
+        "name": "Duisenov Dauren Sapargeldyinovich",
+        "position": "Urologist",
+        "specialty": "Urology, andrology. Urological ultrasound. Highest category physician.",
+        "experience": "17",
+        "education": "MUA — urology-andrology. MBA in healthcare. Bolashak scholar (Israel). Training in South Korea and Germany.",
+        "category": "other",
+        "photo": "",
+        "tags": ["Urology", "Andrology", "Ultrasound"]
+      },
+      {
+        "name": "Zhampeyisov Nurlan Kairzhanovich",
+        "position": "Ultrasound Specialist",
+        "specialty": "Ultrasound diagnostics (14+). Highest qualification. Certified oncologist.",
+        "experience": "29",
+        "education": "Karaganda SMA. Oncology residency. Ultrasound retraining (Almaty). Master's degree MUA.",
+        "category": "uzi",
+        "photo": "",
+        "tags": ["Ultrasound", "Oncology"]
+      },
+      {
+        "name": "Mussabekova Kamila Ruslanovna",
+        "position": "Neurologist, Integrative Physician",
+        "specialty": "Cognitive disorders, dementias, strokes, neuropathies, headaches. Adults (18+).",
+        "experience": "5",
+        "education": "WKMU named after M. Ospanov. Internship at Fujita Hospital (Japan). Kazakhstan-Russian Neurological Forum.",
+        "category": "other",
+        "photo": "",
+        "tags": ["Neurology", "Integrative Medicine", "Cognitive Disorders"]
+      },
+      {
+        "name": "Kamalydenova Magripa Kairdenovna",
+        "position": "Ultrasound Specialist",
+        "specialty": "All types of ultrasound (except screenings and obstetric ultrasound).",
+        "experience": "28",
+        "education": "Astana Medical University.",
+        "category": "uzi",
+        "photo": "",
+        "tags": ["Ultrasound"]
+      },
+      {
+        "name": "Akimzhanova Manshuk Ibragimovna",
+        "position": "ENT Specialist",
+        "specialty": "Full range of ENT services. Patients from 6 years of age.",
+        "experience": "15",
+        "education": "Astana Medical University.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT"]
+      },
+      {
+        "name": "Makhametova Labar Myrzakadyrovna",
+        "position": "ENT Specialist, Integrative Physician",
+        "specialty": "Full range of ENT services. Integrative appointments and check-up programs. Nutritiology.",
+        "experience": "9",
+        "education": "Astana Medical University. Certified nutritionist, International Wellness Academy, Moscow.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT", "Nutritiology", "Check-ups"]
+      },
+      {
+        "name": "Salikova Aigerim Maratovna",
+        "position": "General Practitioner, Integrative Physician",
+        "specialty": "Check-up programs only.",
+        "experience": "7",
+        "education": "Astana Medical University.",
+        "category": "therapy",
+        "photo": "",
+        "tags": ["Therapy", "Check-ups", "Integrative Medicine"]
+      },
+      {
+        "name": "Aldabergen Alua Saulebek​kyzy",
+        "position": "Endocrinologist, Nutritionist",
+        "specialty": "Endocrinology and nutritiology. Sports nutrition, dietology.",
+        "experience": "4",
+        "education": "Sechenov University (degree). UMC — endocrinology residency. EUL — sports nutritiology. Dietology certificate.",
+        "category": "other",
+        "photo": "",
+        "tags": ["Endocrinology", "Nutritiology", "Dietology"]
+      },
+      {
+        "name": "Tursynbakieva Ainur Kalybek​kyzy",
+        "position": "General Practitioner, Integrative Physician",
+        "specialty": "Family physician. Sees children and adults. Integrative appointments and check-ups.",
+        "experience": "6",
+        "education": "KazNMU named after S.D. Asfendiyarov. Course: Integrated Management of Childhood Illness.",
+        "category": "therapy",
+        "photo": "",
+        "tags": ["Therapy", "Pediatrics", "Check-ups"]
+      },
+      {
+        "name": "Bolebayeva Akerke Bakytzhankyz​y",
+        "position": "ENT Specialist, Integrative Physician",
+        "specialty": "All ENT services. Integrative appointments. Nutritiology.",
+        "experience": "5",
+        "education": "Astana Medical University. PrevantAge student. Certified nutritionist, International Wellness Academy, Moscow.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT", "Nutritiology", "Integrative Medicine"]
+      },
+      {
+        "name": "Boltabayev Baurzhan Muratuly",
+        "position": "ENT Specialist",
+        "specialty": "Full range of ENT services for adults and children.",
+        "experience": "5",
+        "education": "Astana Medical University (bachelor's and internship). BMC Presidential Administration — residency.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT"]
+      },
+      {
+        "name": "Amanzholova Gulnur Amanzholkyzy",
+        "position": "ENT Specialist, Integrative Physician",
+        "specialty": "ENT services (from 6 months). No maxillary sinus puncture or abscess drainage.",
+        "experience": "5",
+        "education": "Astana Medical University.",
+        "category": "lor",
+        "photo": "",
+        "tags": ["ENT"]
+      },
+      {
+        "name": "Esentai Bota Serpaikyzy",
+        "position": "Ultrasound Specialist",
+        "specialty": "Ultrasound diagnostics. Non-screening pregnancy ultrasound. No screenings.",
+        "experience": "7",
+        "education": "Astana Medical University.",
+        "category": "uzi",
+        "photo": "",
+        "tags": ["Ultrasound", "Pregnancy"]
+      },
+      {
+        "name": "Kazgaliyeva Shynar Muratovna",
+        "position": "Ultrasound Specialist",
+        "specialty": "Echo CG only (cardiac ultrasound) for children 0–18 years.",
+        "experience": "18",
+        "education": "WKMU named after M. Ospanov.",
+        "category": "uzi",
+        "photo": "",
+        "tags": ["Ultrasound", "Echo CG", "Children"]
+      },
+      {
+        "name": "Baimagambetova Aigul Maratovna",
+        "position": "Nutritionist",
+        "specialty": "Health-coach, nutritiology, microbiota, laboratory diagnostics, menopause. Adults (18+).",
+        "experience": "4",
+        "education": "University of Educational Medicine, Moscow.",
+        "category": "other",
+        "photo": "",
+        "tags": ["Nutritiology", "Microbiota", "Health-coach"]
+      }
+    ]
+  },
+  "hero": {
+    "badge": "Astana · Integrative Medicine",
+    "headline1": "Next-generation",
+    "headline2": "healthcare",
+    "description": "We unite evidence-based science with integrative care. A personal health program — from diagnostics to lasting results.",
+    "cta": "Book an Appointment",
+    "phone": "+7 (701) 273-48-59",
+    "scroll": "Learn more",
+    "stats": {
+      "patients": { "value": "5,000+", "label": "Patients" },
+      "experience": { "value": "10+", "label": "Years of experience" },
+      "directions": { "value": "11", "label": "Specialties" },
+      "return": { "value": "92%", "label": "Patient return rate" }
+    }
+  },
+  "approach": {
+    "eyebrow": "Our approach",
+    "title": "Integrative + evidence-based medicine",
+    "subtitle": "We don't just treat symptoms — we find the root cause and address it systemically.",
+    "items": [
+      {
+        "icon": "system",
+        "title": "Systemic view",
+        "desc": "We see the body as a whole. Every symptom is a signal from the system, not an isolated problem."
+      },
+      {
+        "icon": "evidence",
+        "title": "Evidence-based",
+        "desc": "All diagnostic and treatment methods are validated by clinical research and international protocols."
+      },
+      {
+        "icon": "personal",
+        "title": "Personalization",
+        "desc": "Treatment protocols are created individually — considering genetics, lifestyle and each patient's goals."
+      },
+      {
+        "icon": "prevention",
+        "title": "Prevention",
+        "desc": "We identify risks before disease appears. Working proactively to preserve quality of life for years ahead."
+      }
+    ]
+  },
+  "checkups": {
+    "eyebrow": "Check-ups",
+    "title": "Comprehensive health check programs",
+    "subtitle": "Full diagnostics in one visit — know your health status before symptoms appear",
+    "cta": "Book now",
+    "whyTitle": "Why get a check-up every year?",
+    "whyText": "70% of serious diseases are detected accidentally or already at a late stage. A preventive check-up finds risks before symptoms appear — when treatment is most effective.",
+    "items": [
+      {
+        "slug": "checkup-basic",
+        "icon": "checkup",
+        "name": "Full Body Check-up",
+        "short": "Comprehensive diagnostics in 1 visit",
+        "desc": "Complete health assessment: abdominal ultrasound, complete blood count, biochemistry, therapist consultation. Personal health plan.",
+        "tags": ["Ultrasound", "Lab tests", "Health plan"],
+        "price": "from 30,000 ₸"
+      },
+      {
+        "slug": "checkup-heart",
+        "icon": "cardiology",
+        "name": "Cardiac Check-up",
+        "short": "Cardiovascular screening",
+        "desc": "ECG, echocardiography, lipid profile, Holter monitoring. Cardiovascular risk assessment.",
+        "tags": ["ECG", "Echo", "Cholesterol"],
+        "price": "from 25,000 ₸"
+      },
+      {
+        "slug": "antiage",
+        "icon": "antiage",
+        "name": "Anti-age / Preventage",
+        "short": "Slow down biological aging",
+        "desc": "Hormonal diagnostics, bioimpedance analysis, anti-age protocol. Restore energy and quality of life.",
+        "tags": ["Hormones", "Energy", "Longevity"],
+        "price": "from 50,000 ₸"
+      },
+      {
+        "slug": "checkup-hormones",
+        "icon": "endocrinology",
+        "name": "Hormonal Check-up",
+        "short": "Full hormonal panel",
+        "desc": "Thyroid, sex hormones, adrenal glands, insulin resistance. Detection of hidden metabolic disorders.",
+        "tags": ["Thyroid", "Sex hormones", "Adrenal"],
+        "price": "from 35,000 ₸"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Clinic services",
+    "title": "Medical specialties",
+    "subtitle": "Specialized care across 6 key areas — consultations, diagnostics, treatment",
+    "tabServices": "Services",
+    "cta": "Book now",
+    "items": [
+      {
+        "slug": "cardiology",
+        "icon": "cardiology",
+        "name": "Cardiology",
+        "short": "Heart and vascular care",
+        "desc": "ECG, 24-hour Holter monitoring, echocardiography. Diagnosis and treatment of cardiovascular diseases.",
+        "fullDesc": "Cardiology at M Clinic covers the full cycle of diagnostics and treatment of heart and vascular diseases. Our cardiologists use state-of-the-art equipment to provide accurate diagnosis and develop personalized treatment protocols for each patient.",
+        "features": ["Cardiologist consultation", "ECG (electrocardiogram)", "24-hour Holter monitoring", "Echocardiography (heart ultrasound)", "24-hour blood pressure monitoring", "Cardiac complex for children / adults", "Treatment of hypertension, arrhythmia, heart failure", "Preventive cardiology programs"],
+        "tags": ["ECG", "Holter", "Blood pressure"],
+        "price": "from 20,000 ₸"
+      },
+      {
+        "slug": "neurology",
+        "icon": "neurology",
+        "name": "Neurology",
+        "short": "Nervous system and pain",
+        "desc": "Headaches, migraines, sleep disorders, spinal diseases. Comprehensive diagnostics and treatment.",
+        "fullDesc": "M Clinic neurologists specialize in diagnosing and treating nervous system diseases. We use a comprehensive approach combining medical treatment with physiotherapy and nutritional support for lasting results.",
+        "features": ["Neurologist consultation", "Headache and migraine diagnostics", "Sleep disorder treatment", "Spinal disease therapy", "Autonomic disorder treatment", "Back and neck pain diagnosis and treatment", "Rehabilitation after neurological conditions"],
+        "tags": ["Migraine", "Sleep", "Spine"],
+        "price": "from 20,000 ₸"
+      },
+      {
+        "slug": "endocrinology",
+        "icon": "endocrinology",
+        "name": "Endocrinology",
+        "short": "Hormones and metabolism",
+        "desc": "Thyroid, adrenal glands, pancreas. Diagnostics and correction of hormonal disorders.",
+        "fullDesc": "M Clinic endocrinology covers the full spectrum of hormonal disorder diagnostics and treatment. We work with thyroid, adrenal, pancreatic and reproductive system conditions, combining lab diagnostics with individualized treatment protocols.",
+        "features": ["Endocrinologist consultation", "Thyroid ultrasound", "Hormonal disorder diagnostics", "Thyroid correction", "Type 1 and Type 2 diabetes treatment", "Weight loss programs", "Nutritional support", "Menopause and perimenopause management"],
+        "tags": ["Thyroid", "Diabetes", "Hormones"],
+        "price": "from 17,000 ₸"
+      },
+      {
+        "slug": "therapy",
+        "icon": "therapy",
+        "name": "General Medicine",
+        "short": "Primary care and prevention",
+        "desc": "Diagnosis and treatment of chronic and acute diseases. Preventive checkups. Referrals to specialists.",
+        "fullDesc": "M Clinic therapists are the first line of care for any health concern. We diagnose acute and chronic conditions, create treatment plans, refer to specialists, and support the patient throughout the entire course of treatment.",
+        "features": ["Initial and follow-up consultation", "URTI, flu, bronchitis treatment", "Chronic disease management", "Preventive checkups and certificates", "Home visit by doctor", "Online consultations", "Specialist referrals and lab orders", "Integrative and nutritional support"],
+        "tags": ["URTI", "GI tract", "Immunity"],
+        "price": "from 17,000 ₸"
+      },
+      {
+        "slug": "lor",
+        "icon": "lor",
+        "name": "ENT",
+        "short": "Ear, nose and throat",
+        "desc": "Diagnosis and treatment of ear, throat, nose and sinus diseases. Rhinoscopy, otoscopy.",
+        "fullDesc": "The ENT department at M Clinic offers a full range of diagnostics and treatment for ear, nose and throat conditions. Modern endoscopic equipment enables accurate diagnosis and effective treatment in a comfortable, queue-free environment.",
+        "features": ["ENT specialist consultation", "Endoscopic ENT examination", "Audiometry and tympanometry", "Nasal and tonsillar irrigation (Tonsilor)", "Treatment of sinusitis, otitis, tonsillitis", "Physiotherapy (UV, UZOL)", "Pari-sinus inhalation therapy", "Minor surgical procedures"],
+        "tags": ["Throat", "Nose", "Sinuses"],
+        "price": "from 17,000 ₸"
+      },
+      {
+        "slug": "pediatrics",
+        "icon": "pediatrics",
+        "name": "Pediatrics",
+        "short": "Children's health",
+        "desc": "Preventive exams, vaccination, diagnosis and treatment of childhood diseases from birth to 18 years.",
+        "fullDesc": "M Clinic pediatricians provide comprehensive medical care for children from birth to 18 years. We create a trusting and comfortable atmosphere where children feel safe and parents get all the answers they need.",
+        "features": ["Initial and preventive examination", "Vaccination per national schedule", "Childhood disease diagnosis and treatment", "Newborn and infant monitoring", "Pediatrician home visit", "Online pediatrician consultations", "School and sports medical certificates", "Vitamins and nutritional support"],
+        "tags": ["Children", "Vaccination", "Checkup"],
+        "price": "from 17,000 ₸"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "About clinic",
+    "title": "M Clinic — full-cycle medical centre",
+    "subtitle": "M Clinic was founded in 2019 and named after Mukhtar Umarov — a highest-category surgeon-oncologist whose core value was human life. Located in central Astana: 650 sq.m, 4 floors, 30+ specialists.",
+    "mission": "Our mission is to prevent illness and preserve active longevity. We go beyond treating symptoms — we eliminate root causes using evidence-based medicine and the leading Anti-Age and PreventAge protocols.",
+    "founders": "Founders: Umarova Mukadas Mukhtarovna (ENT specialist, highest category) and Umarov Zakirjon Mukhtarovich.",
+    "values": [
+      { "icon": "evidence", "title": "Evidence-based approach", "desc": "Treatment protocols grounded in clinical research and Anti-Age / PreventAge international standards" },
+      { "icon": "personal", "title": "Holistic approach", "desc": "We treat the body as a whole — nutrition, lifestyle, hormonal balance and more" },
+      { "icon": "tech", "title": "Latest-generation equipment", "desc": "Ultrasound, ENT diagnostics, in-house laboratory and procedure rooms — all under one roof" },
+      { "icon": "care", "title": "Full-cycle medical centre", "desc": "Consultations, tests, procedures, Biowellness pharmacy and home doctor visits" }
+    ],
+    "stats": [
+      { "value": "2019", "label": "Founded" },
+      { "value": "800+", "label": "Diagnoses treated" },
+      { "value": "30+", "label": "Specialists on staff" },
+      { "value": "650 m²", "label": "Clinic area" }
+    ],
+    "history": [
+      { "year": "2017", "text": "Opening of Dr. Umarov's private practice" },
+      { "year": "2019", "text": "M Clinic launched as a multi-specialty clinic in central Astana" },
+      { "year": "2020", "text": "Paediatrics, BioLIFE pharmacy and integrative medicine (Anti-Age & PreventAge) added" },
+      { "year": "2023", "text": "650 m² multi-functional centre opened: Biowellness pharmacy, in-house lab, Twins café" }
+    ],
+    "cta": "Book an appointment"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Health insights",
+    "subtitle": "Articles and tips from M Clinic doctors — only verified facts",
+    "readMore": "Read article",
+    "posts": [
+      {
+        "slug": "checkup-why",
+        "category": "Prevention",
+        "title": "Why you should get a check-up every year: 5 reasons that may surprise you",
+        "excerpt": "Many people put off preventive exams until symptoms appear. Here's why that's a dangerous mistake and what can be caught at an early stage.",
+        "date": "May 12, 2025",
+        "readTime": "5 min"
+      },
+      {
+        "slug": "antiage-hormones",
+        "category": "Anti-age",
+        "title": "Hormones and age: how to maintain energy after 40",
+        "excerpt": "As we age, key hormone levels decline. We break down what happens to the body and which modern methods help maintain quality of life.",
+        "date": "April 28, 2025",
+        "readTime": "7 min"
+      },
+      {
+        "slug": "sleep-health",
+        "category": "Neurology",
+        "title": "Sleep as medicine: why 7 hours is the minimum",
+        "excerpt": "Chronic sleep deprivation is linked to heart disease, diabetes and early aging. A neurologist explains how to improve sleep without medication.",
+        "date": "April 15, 2025",
+        "readTime": "6 min"
+      }
+    ]
+  },
+  "howwework": {
+    "eyebrow": "Process",
+    "title": "Three steps to your health",
+    "subtitle": "A simple and clear path from first contact to lasting results",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Book",
+        "desc": "Submit a request online or call us. We'll find a convenient time and specialty within 15 minutes.",
+        "detail": "Open Mon–Sun 8:00–20:00"
+      },
+      {
+        "number": "02",
+        "title": "Diagnose",
+        "desc": "Comprehensive examination on the day of your visit. Ultrasound, lab tests, specialist consultation — all in one.",
+        "detail": "All tests on the same day"
+      },
+      {
+        "number": "03",
+        "title": "Results",
+        "desc": "Get your personal treatment plan, detailed recommendations and doctor support throughout your journey.",
+        "detail": "24/7 support via messengers"
+      }
+    ]
+  },
+  "doctor": {
+    "eyebrow": "Chief Physician",
+    "name": "Mukhtar Umarov",
+    "title": "Mukhtar\nUmarov",
+    "position": "Senior Physician — General Medicine",
+    "bio": "Over 10 years of experience in integrative and evidence-based medicine. I specialize in comprehensive diagnostics, anti-age therapy and prevention of age-related diseases. I train annually at leading medical centers in Europe and the US.",
+    "specialties": ["Integrative Medicine", "Anti-age / Preventage", "Cardiology", "Neurology", "Endocrinology", "General Medicine", "ENT", "Pediatrics"],
+    "stats": [
+      { "value": "10+", "label": "Years exp." },
+      { "value": "5000+", "label": "Patients" },
+      { "value": "92%", "label": "Return rate" }
+    ],
+    "cta": "Book with doctor",
+    "specializationsTitle": "Specialties",
+    "certificatesTitle": "Certificates & Diplomas",
+    "certificatesDesc": "Regular advanced training in Europe and the US"
+  },
+  "stats": {
+    "eyebrow": "M Clinic by the numbers",
+    "title": "Results speak for themselves",
+    "items": [
+      { "value": "5000", "suffix": "+", "label": "Patients treated" },
+      { "value": "10", "suffix": "+", "label": "Years in Astana" },
+      { "value": "11", "suffix": "", "label": "Medical specialties" },
+      { "value": "92", "suffix": "%", "label": "Patient return rate" }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What patients say",
+    "subtitle": "Real stories — real results",
+    "cta": "Book an appointment",
+    "items": [
+      {
+        "name": "Aigerim S.",
+        "service": "Health Check-up",
+        "rating": "5",
+        "text": "Had a full check-up with Dr. Umarov. Very attentive, explained everything in detail. Got a real, comprehensive health plan — not just 'take vitamins', but concrete steps. Highly recommend."
+      },
+      {
+        "name": "Dmitry K.",
+        "service": "Cardiology",
+        "rating": "5",
+        "text": "Came in with heart complaints. ECG and ultrasound done quickly, doctor diagnosed immediately. Two weeks later I felt significantly better. Really appreciated the clear explanations."
+      },
+      {
+        "name": "Zarina M.",
+        "service": "Endocrinology",
+        "rating": "5",
+        "text": "Had been trying to understand my hormones for ages — nobody gave clear answers. At M Clinic they did everything comprehensively. Finally found a doctor who sees the whole picture."
+      },
+      {
+        "name": "Alexey N.",
+        "service": "Neurology",
+        "rating": "5",
+        "text": "Had headaches for over a year. Dr. Umarov ran tests, found the cause and built a treatment program. After the course, headaches almost completely gone. Grateful for the systematic approach."
+      },
+      {
+        "name": "Zhanna T.",
+        "service": "Anti-age program",
+        "rating": "5",
+        "text": "Signed up for the Anti-age program. Very systematic approach: tests, bioimpedance, nutrition and lifestyle recommendations. Within a month I noticed real changes in energy levels."
+      },
+      {
+        "name": "Serik A.",
+        "service": "Pediatrics",
+        "rating": "5",
+        "text": "Brought my child for a check-up. The doctor connected with my child, explained everything calmly and clearly. Top-level professionalism. The whole family gets treated here now."
+      }
+    ]
+  },
+  "prices": {
+    "tabPrices": "Prices",
+    "eyebrow": "Transparent",
+    "title": "Prices & programs",
+    "subtitle": "Honest pricing with no hidden fees",
+    "note": "Exact cost is determined after the initial consultation",
+    "cta": "Book now",
+    "popular": "Popular",
+    "items": [
+      {
+        "name": "General consultation",
+        "price": "from 8,000 ₸",
+        "desc": "Primary or follow-up appointment, examination, treatment",
+        "features": ["Physical examination", "Treatment prescription", "Specialist referrals", "Prescriptions & certificates"],
+        "highlight": "false"
+      },
+      {
+        "name": "Basic check-up",
+        "price": "from 30,000 ₸",
+        "desc": "Comprehensive diagnostics in one visit",
+        "features": ["Doctor examination", "Abdominal ultrasound", "Core blood tests", "Health plan"],
+        "highlight": "true"
+      },
+      {
+        "name": "Extended check-up",
+        "price": "from 60,000 ₸",
+        "desc": "Full analysis with hormonal panel",
+        "features": ["Everything in basic", "Hormonal panel", "Bioimpedance analysis", "Consultation recording"],
+        "highlight": "false"
+      },
+      {
+        "name": "Anti-age program",
+        "price": "from 50,000 ₸",
+        "desc": "Diagnostics and correction of age-related changes",
+        "features": ["Hormonal status", "Anti-age protocol", "Nutraceutical guidance", "3 months support"],
+        "highlight": "false"
+      },
+      {
+        "name": "Ultrasound",
+        "price": "from 5,000 ₸",
+        "desc": "Ultrasound diagnostics of any organ",
+        "features": ["Abdomen", "Thyroid", "Pelvic organs", "Neck vessels"],
+        "highlight": "false"
+      },
+      {
+        "name": "Cardiac assessment",
+        "price": "from 20,000 ₸",
+        "desc": "Complete heart and vascular diagnostics",
+        "features": ["ECG with interpretation", "24h Holter monitoring", "Cardiologist consultation", "Treatment plan"],
+        "highlight": "false"
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Online booking",
+    "title": "Book an appointment",
+    "subtitle": "Leave a request — we'll call you back within 15 minutes",
+    "name": "Your name",
+    "namePlaceholder": "John Smith",
+    "phone": "Phone number",
+    "phonePlaceholder": "+7 (___) ___-__-__",
+    "service": "Choose a specialty",
+    "servicePlaceholder": "Select a service...",
+    "comment": "Comment (optional)",
+    "commentPlaceholder": "Briefly describe your request...",
+    "submit": "Send request",
+    "submitting": "Sending...",
+    "success": "✓ Request received! We'll contact you within 15 minutes.",
+    "submitAnother": "Send another request",
+    "error": "Error. Please try again or call us.",
+    "privacy": "By clicking the button you agree to our privacy policy",
+    "services": ["Basic check-up", "Extended check-up", "Anti-age program", "Cardiology", "Neurology", "Endocrinology", "General Medicine", "Ultrasound", "ENT", "Pediatrics", "Urology", "Other"]
+  },
+  "gallery": {
+    "eyebrow": "Our Clinic",
+    "title1": "A modern space",
+    "title2": "for your health",
+    "subtitle": "Our clinic is equipped with modern technology and built with care for every patient.",
+    "address": "Astana, T.Ryskulova st. 5/2",
+    "hours": "Mon–Sun: 8:00–20:00"
+  },
+  "contacts": {
+    "eyebrow": "How to find us",
+    "title": "Contacts",
+    "address": "Astana, T.Ryskulova st. 5/2",
+    "phone": "+7 (701) 273-48-59",
+    "email": "info@mclinic.kz",
+    "instagram": "@mclinic.kz",
+    "hours": "Mon–Sun: 8:00–20:00",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Working hours",
+    "mapLink": "Open in maps",
+    "callLabel": "Call",
+    "writeLabel": "Write"
+  },
+  "footer": {
+    "tagline": "Next-generation integrative medicine",
+    "rights": "© 2025 M Clinic. All rights reserved.",
+    "address": "Astana, T.Ryskulova st. 5/2",
+    "navTitle": "Navigation",
+    "bookingTitle": "Booking",
+    "bookingCta": "Book a doctor",
+    "bookingOnline": "Book online",
+    "links": {
+      "approach": "Approach",
+      "checkups": "Check-ups",
+      "services": "Services",
+      "about": "About",
+      "doctors": "Doctors",
+      "blog": "Blog",
+      "prices": "Prices",
+      "contacts": "Contacts"
+    },
+    "social": "Follow us"
+  }
+}
