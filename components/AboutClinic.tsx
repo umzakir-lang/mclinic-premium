@@ -127,7 +127,7 @@ export function AboutClinic() {
 
         {/* Values grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {values.map((v, i) => (
+          {values.map((v: { icon: string; title: string; desc: string }, i: number) => (
             <div key={i}
               className={`reveal reveal-delay-${i + 2} group p-6 rounded-2xl bg-white border border-[#E8EFF6] hover:border-[#76b9ff] hover:shadow-md transition-all duration-300`}
               onMouseEnter={(e) => { e.currentTarget.style.transform = "translateY(-4px)"; }}
@@ -153,7 +153,7 @@ export function AboutClinic() {
               <div className="absolute left-0 right-0 top-5 h-px hidden md:block"
                 style={{ background: "linear-gradient(90deg, transparent, #b0daff 20%, #b0daff 80%, transparent)" }} />
               <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-                {history.map((h, i) => (
+                {history.map((h: { year: string; text: string }, i: number) => (
                   <div key={i} className="relative flex flex-col items-center text-center">
                     {/* Dot */}
                     <div className="w-10 h-10 rounded-full flex items-center justify-center mb-3 z-10 font-black text-sm"
