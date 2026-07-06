@@ -115,7 +115,7 @@ export function AboutClinic() {
 
             {/* Stats row */}
             <div className="grid grid-cols-4 gap-2">
-              {stats.map((s, i) => (
+              {stats.map((s: { value: string; label: string }, i: number) => (
                 <div key={i} className="text-center py-3 px-2 rounded-2xl bg-white border border-[#E8EFF6]">
                   <div className="font-black text-[#0f2c54] text-lg leading-none mb-0.5">{s.value}</div>
                   <div className="text-[#94A3B8] text-[10px] leading-snug">{s.label}</div>
